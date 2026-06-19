@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Engagement Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Great+Vibes&family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="loader" aria-label="Loading invitation">
+    <div class="loader-ring"></div>
+    <h1>J & D</h1>
+  </div>
+
+  <button id="introScreen" type="button" aria-label="Open engagement invitation">
+    <span class="intro-orbit"></span>
+    <span class="intro-toran" aria-hidden="true"></span>
+    <span class="intro-monogram">J & D</span>
+    <span class="intro-copy">Tap to open the sagai invitation</span>
+  </button>
+
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div id="petalLayer" aria-hidden="true"></div>
+  <div class="curtain-system" aria-hidden="true">
+    <div class="curtain curtain-left"></div>
+    <div class="curtain curtain-right"></div>
+    <div class="curtain-glow"></div>
+  </div>
+
+  <main>
+    <section class="hero panel page-panel">
+      <video autoplay muted loop playsinline id="heroVideo"></video>
+      <div class="hero-fallback" aria-hidden="true"></div>
+      <div class="overlay"></div>
+      <div class="mandap-frame" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+      <div class="toran toran-top" aria-hidden="true"></div>
+      <div class="elephant elephant-left" aria-hidden="true">
+        <svg viewBox="0 0 220 180" role="img">
+          <path d="M40 128c-12-17-14-48 2-72 17-25 48-38 82-32 33 6 58 27 67 56 8 25 1 54-17 71-14 14-38 18-54 6-12-9-16-23-12-38 4-17 18-27 34-26 12 1 22 8 25 19 4 14-3 27-14 33" />
+          <path d="M78 64c-22 10-34 28-35 52 0 17 9 32 23 39 13 6 28 3 36-8" />
+          <path d="M50 92c-25 2-38 16-38 34 0 15 10 28 27 33" />
+          <path d="M132 59c21 4 38 18 47 39 7 16 7 35-1 51" />
+          <path d="M82 92c21-16 49-16 72 0" />
+          <path d="M71 51l-17-22m68-3 8 25m38 4 22-19" />
+          <circle cx="91" cy="71" r="4" />
+        </svg>
+      </div>
+      <div class="elephant elephant-right" aria-hidden="true">
+        <svg viewBox="0 0 220 180" role="img">
+          <path d="M40 128c-12-17-14-48 2-72 17-25 48-38 82-32 33 6 58 27 67 56 8 25 1 54-17 71-14 14-38 18-54 6-12-9-16-23-12-38 4-17 18-27 34-26 12 1 22 8 25 19 4 14-3 27-14 33" />
+          <path d="M78 64c-22 10-34 28-35 52 0 17 9 32 23 39 13 6 28 3 36-8" />
+          <path d="M50 92c-25 2-38 16-38 34 0 15 10 28 27 33" />
+          <path d="M132 59c21 4 38 18 47 39 7 16 7 35-1 51" />
+          <path d="M82 92c21-16 49-16 72 0" />
+          <path d="M71 51l-17-22m68-3 8 25m38 4 22-19" />
+          <circle cx="91" cy="71" r="4" />
+        </svg>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow">Sagai Invitation</p>
+        <h2 id="names"></h2>
+        <h1>Ring Ceremony</h1>
+        <p class="save">With blessings of family and elders</p>
+        <h3 id="dateText"></h3>
+      </div>
+      <div class="scroll-cue" aria-hidden="true">Scroll</div>
+    </section>
+
+    <section class="countdown panel section-depth page-panel">
+      <div class="section-ornament" aria-hidden="true"></div>
+      <p class="eyebrow">Shubh Muhurat Awaits</p>
+      <h2>The countdown to our ring ceremony</h2>
+      <div id="timer" class="timer-grid"></div>
+    </section>
+
+    <section class="story panel section-depth page-panel">
+      <div class="section-copy">
+        <p class="eyebrow">Our Kahani</p>
+        <h2>Two families, two hearts, one blessed beginning</h2>
+      </div>
+      <div id="storyBox" class="story-cards"></div>
+    </section>
+
+    <section class="event panel section-depth page-panel">
+      <div class="event-card glass-card">
+        <p class="eyebrow">Sagai Ceremony</p>
+        <h2>Event Details</h2>
+        <p id="venue" class="venue"></p>
+        <p id="dress" class="dress"></p>
+        <a id="routeLink" class="route-button" href="#" target="_blank" rel="noreferrer">Open Map</a>
+      </div>
+    </section>
+
+    <section class="gallery panel page-panel">
+      <div class="section-copy">
+        <p class="eyebrow">Yaadein</p>
+        <h2>Memories wrapped in gold</h2>
+      </div>
+      <div class="film-strip" id="gallery"></div>
+    </section>
+
+    <section class="map panel section-depth page-panel">
+      <div class="section-copy">
+        <p class="eyebrow">Venue</p>
+        <h2>Please join us with your blessings</h2>
+      </div>
+      <div class="map-container">
+        <iframe id="mapFrame" loading="lazy" title="Engagement venue map"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <audio id="music" loop></audio>
+
+  <div id="musicControl">
+    <button id="musicBtn" type="button">Play Music</button>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
